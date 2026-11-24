@@ -270,6 +270,7 @@ GameObject:
   - component: {fileID: 553973963}
   - component: {fileID: 553973964}
   - component: {fileID: 553973965}
+  - component: {fileID: 553973966}
   m_Layer: 0
   m_Name: Manager
   m_TagString: Untagged
@@ -354,6 +355,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LightManipulation
   pointLight: {fileID: 586399347}
+  changeRandomColor: {r: 0, g: 0, b: 0, a: 0}
   amplitude: 5
   frequency: 1
   maxDistance: 5
@@ -371,6 +373,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RayCastManipulation
   numRaycasts: 1
+--- !u!114 &553973966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 553973959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5bae3b42b8166b4d8e475b832005464, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  changeColorMaterial: {fileID: 2100000, guid: 70ac7af05a44baf48bc4cd9d585d12d8, type: 2}
 --- !u!1 &586399347
 GameObject:
   m_ObjectHideFlags: 0
