@@ -268,6 +268,8 @@ GameObject:
   - component: {fileID: 553973961}
   - component: {fileID: 553973962}
   - component: {fileID: 553973963}
+  - component: {fileID: 553973964}
+  - component: {fileID: 553973965}
   m_Layer: 0
   m_Name: Manager
   m_TagString: Untagged
@@ -321,7 +323,7 @@ MonoBehaviour:
   moveFrequency: 2
   moveAmplitude: 3
   moveOffset: 0
-  scaleFrequency: 2
+  scaleFrequency: 1.5
   scaleAmplitude: 2
   scaleOffset: 0
   rotationSpeed: 1
@@ -337,8 +339,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b3ae6ac6c1c5d845b5d5bf70c9421ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraControl
-  distance: 10
+  distance: 15
   orbitSpeed: 5
+--- !u!114 &553973964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 553973959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a8b7afeee1602e489d475b127627d4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightManipulation
+  pointLight: {fileID: 586399347}
+  amplitude: 5
+  frequency: 1
+  maxDistance: 5
+  verticalAmplitude: 2
+--- !u!114 &553973965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 553973959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44be580279333f9479f142cee2bbbf41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RayCastManipulation
+  numRaycasts: 1
 --- !u!1 &586399347
 GameObject:
   m_ObjectHideFlags: 0
