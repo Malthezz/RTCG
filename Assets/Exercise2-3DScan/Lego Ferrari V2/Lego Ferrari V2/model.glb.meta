@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: f6b36bc338392e24693ddc568d2df86d
+guid: 7a9ea541f64a6f940a0b0ef8417374bd
 ScriptedImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -26,9 +26,9 @@ ScriptedImporter:
     sceneObjectCreation: 2
   assetDependencies:
   - type: 1
-    originalUri: Assets\Exercise2-3DScan\Lego Ferrari V2\tex_u0_v0_diffuse.jpg
-    assetPath: Assets\Exercise2-3DScan\Lego Ferrari V2\tex_u0_v0_diffuse.jpg
+    originalUri: Assets\Exercise2-3DScan\Lego Ferrari V2\Lego Ferrari V2\tex_u0_v0_diffuse.jpg
+    assetPath: Assets\Exercise2-3DScan\Lego Ferrari V2\Lego Ferrari V2\tex_u0_v0_diffuse.jpg
   - type: 1
-    originalUri: Assets\Exercise2-3DScan\Lego Ferrari V2\tex_u0_v0_normal.jpg
-    assetPath: Assets\Exercise2-3DScan\Lego Ferrari V2\tex_u0_v0_normal.jpg
+    originalUri: Assets\Exercise2-3DScan\Lego Ferrari V2\Lego Ferrari V2\tex_u0_v0_normal.jpg
+    assetPath: Assets\Exercise2-3DScan\Lego Ferrari V2\Lego Ferrari V2\tex_u0_v0_normal.jpg
   reportItems: []
