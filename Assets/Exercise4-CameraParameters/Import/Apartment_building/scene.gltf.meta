@@ -1,0 +1,67 @@
+fileFormatVersion: 2
+guid: 7bf3000151868d445bfc79064fa7c01a
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\scene.bin
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\scene.bin
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_16_baseColor.jpeg
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_16_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\nardeh_baseColor.jpeg
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\nardeh_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_25_baseColor.png
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_25_baseColor.png
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\rail_baseColor.jpeg
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\rail_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\wall_baseColor.jpeg
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\wall_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_10_baseColor.jpeg
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_10_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_14_baseColor.jpeg
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_14_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_15_baseColor.jpeg
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_15_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_7_baseColor.jpeg
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_7_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_13_baseColor.jpeg
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_13_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_12_baseColor.png
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_12_baseColor.png
+  - type: 1
+    originalUri: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_19_baseColor.jpeg
+    assetPath: Assets\Exercise4-CameraParameters\residential_complex_modern_apartment_building\textures\Material_19_baseColor.jpeg
+  reportItems: []
