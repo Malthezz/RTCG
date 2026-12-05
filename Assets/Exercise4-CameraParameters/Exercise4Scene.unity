@@ -94,7 +94,7 @@ LightmapSettings:
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
   m_LightingDataAsset: {fileID: 112000000, guid: 39618a17ebfa03644b63ec5fc35edff6, type: 2}
-  m_LightingSettings: {fileID: 0}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: eefecefecc2256142981a682809b20aa, type: 2}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -582,7 +582,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5
+      value: 0.45
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_LocalScale.y
@@ -634,7 +634,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_ConstrainProportionsScale
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5593555357284852606, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_Name
@@ -663,7 +663,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5
+      value: 0.45
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_LocalScale.y
@@ -715,7 +715,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_ConstrainProportionsScale
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5593555357284852606, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_Name
@@ -860,7 +860,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 3
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.9883971, b: 0.8632076, a: 1}
   m_Intensity: 4
   m_Range: 10
   m_SpotAngle: 30
@@ -958,7 +958,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 1
-  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  m_Color: {r: 1, g: 0.91014725, b: 0.6650944, a: 1}
   m_Intensity: 1
   m_Range: 10
   m_SpotAngle: 30
@@ -1071,7 +1071,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5
+      value: 0.45
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_LocalScale.y
@@ -1123,7 +1123,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_ConstrainProportionsScale
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5593555357284852606, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_Name
@@ -1413,7 +1413,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5
+      value: 0.45
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_LocalScale.y
@@ -1465,7 +1465,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_ConstrainProportionsScale
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5593555357284852606, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_Name
@@ -1494,7 +1494,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5
+      value: 0.45
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_LocalScale.y
@@ -1546,7 +1546,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5110350115709794756, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_ConstrainProportionsScale
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5593555357284852606, guid: e8f3f166bee02244cb8394ab8bba1b07, type: 3}
       propertyPath: m_Name
