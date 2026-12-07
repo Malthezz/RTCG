@@ -435,6 +435,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Lego Ferrari
       objectReference: {fileID: 0}
+    - target: {fileID: 5593555357284852606, guid: d38ac5ce60bbb414ab9f6b79a8be5b1e, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
